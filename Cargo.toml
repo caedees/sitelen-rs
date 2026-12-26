@@ -1,0 +1,16 @@
+[package]
+name = "sitelen-rs"
+version = "0.1.0"
+edition = "2024"
+description = "A tiny iced-style TUI framework: declarative widgets, flex layout, and full-screen framed terminal rendering."
+license = "MIT"
+repository = "https://github.com/caedees/sitelen-rs"
+readme = "README.md"
+keywords = ["tui", "terminal", "ui", "framework", "widgets"]
+categories = ["command-line-interface", "gui"]
+
+[lib]
+name = "sitelen"
+path = "src/lib.rs"
+
+[dependencies]
