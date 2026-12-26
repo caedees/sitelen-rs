@@ -7,6 +7,8 @@
 //! (`use sitelen::{column, row};`), because the standard prelude already
 //! defines a built-in `column!` macro.
 
+#![doc = include_str!("../README.md")]
+
 pub mod buffer;
 pub mod layout;
 pub mod palette;
